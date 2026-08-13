@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetrix</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <h1>TETRIX</h1>
+        <p>Unser eigener Block-Stacking-Klassiker</p>
+      </div>
+      <button id="restartBtn">Neustart</button>
+    </header>
+
+    <section class="layout">
+      <div class="game-wrap">
+        <canvas id="game" width="300" height="600"></canvas>
+
+        <div id="overlay" class="overlay visible">
+          <div class="panel">
+            <div class="icon">🧱</div>
+            <h2 id="overlayTitle">Tetrix</h2>
+            <p id="overlayText">Baue vollständige Reihen und räume sie ab.</p>
+            <button id="startBtn">Start</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="card">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+
+        <div class="card">
+          <span>Highscore</span>
+          <strong id="highScore">0</strong>
+        </div>
+
+        <div class="card">
+          <span>Level</span>
+          <strong id="level">1</strong>
+        </div>
+
+        <div class="card">
+          <span>Linien</span>
+          <strong id="lines">0</strong>
+        </div>
+
+        <div class="card next-card">
+          <span>Nächster Stein</span>
+          <canvas id="next" width="140" height="140"></canvas>
+        </div>
+
+        <div class="card">
+          <span>Steuerung</span>
+          <p>
+            ← → Bewegen<br>
+            ↑ Drehen<br>
+            ↓ Schneller<br>
+            Leertaste = Sofort fallen<br>
+            P = Pause
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="mobile-controls">
+      <button data-action="left">◀</button>
+      <button data-action="rotate">⟳</button>
+      <button data-action="right">▶</button>
+      <button data-action="down">▼</button>
+      <button data-action="drop">DROP</button>
+    </section>
+
+    <script src="js/game.js"></script>
+  </main>
+</body>
+</html>
